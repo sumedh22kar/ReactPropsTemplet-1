@@ -1,16 +1,141 @@
-# React + Vite
+# React Props Template Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React UI template project created to understand React's Component-Based Architecture and how to pass data between components using Props.
 
-Currently, two official plugins are available:
+This project was built for practice purposes to learn how small reusable components work together to create a complete UI structure.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📚 Concepts Covered
 
-## React Compiler
+- React Component-Based Architecture
+- Functional Components
+- Parent and Child Components
+- Props
+- Reusable Components
+- Component Composition
+- Data Flow (Parent ➜ Child)
+- JSX
+- Dynamic Rendering using `.map()`
+- Tailwind CSS Styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🏗️ Project Structure
 
-## Expanding the ESLint configuration
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Section1
+│
+├── Navbar
+│
+└── Page1Content
+│ ├── LeftContent
+│ │ ├── HeroText
+│ │ └── Arrow
+│ │
+│ └── RightContent
+│ └── RightCard
+│ └── RightCardContent
+
+```
+
+## 🔄 How Props Work
+
+The parent component passes data to child components using props.
+
+Example:
+
+```jsx
+<RightContent users={props.users} />
+```
+
+`RightContent` receives the `users` array and dynamically creates cards using `.map()`.
+
+```jsx
+{props.users.map((elem, idx) => (
+  <RigthCard
+    key={idx}
+    color={elem.color}
+    id={idx}
+    img={elem.img}
+    tag={elem.tag}
+  />
+))}
+```
+
+## 🧩 Components Used
+
+| Component | Purpose |
+|-----------|---------|
+| Section1 | Main page container |
+| Navbar | Top navigation section |
+| Page1Content | Holds left and right content |
+| LeftContent | Hero section |
+| HeroText | Main heading and description |
+| Arrow | Arrow icon |
+| RightContent | Displays multiple cards |
+| RigthCard | Individual card |
+| RightCardContent | Card overlay content |
+
+## 🛠️ Technologies Used
+
+- React
+- JavaScript (ES6)
+- JSX
+- Tailwind CSS
+- Remix Icons
+
+## 🎯 Learning Objectives
+
+The goal of this project was to understand:
+
+- How React components are divided into small reusable parts.
+- How to pass data using props.
+- How parent and child components communicate.
+- How to render multiple components dynamically.
+- How component composition improves code readability and maintainability.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/your-repository-name.git
+```
+
+Go to the project folder:
+
+```bash
+cd your-repository-name
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+## 📌 Note
+
+This project was created for learning purposes and is my first practice project focused on understanding React Props and Component-Based Architecture.
+
+Future improvements may include:
+
+- Responsive design
+- Better animations
+- API integration
+- State management
+- React Hooks implementation
+
+---
+
+### Author
+
+**Sumedh Baviskar**
+
+Java Full Stack Developer
+
+Learning React by building reusable UI components.
