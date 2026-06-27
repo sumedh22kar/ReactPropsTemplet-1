@@ -94,18 +94,6 @@ The goal of this project was to understand:
 
 ## 🚀 Getting Started
 
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/your-repository-name.git
-```
-
-Go to the project folder:
-
-```bash
-cd your-repository-name
-```
-
 Install dependencies:
 
 ```bash
